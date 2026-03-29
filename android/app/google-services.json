@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365773559020",
+    "project_id": "healthtrack-ai-app-8f989",
+    "storage_bucket": "healthtrack-ai-app-8f989.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365773559020:android:6e7b6e2976d10a94c801c9",
+        "android_client_info": {
+          "package_name": "com.example.healthtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAHiVSCqCGaKAgTHXks0P3zj-slitVd28"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
